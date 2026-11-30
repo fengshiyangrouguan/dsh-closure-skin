@@ -426,6 +426,10 @@ html[data-dsh-closure-skin] .cl-scene {
     radial-gradient(90% 65% at 82% 8%, rgba(126, 14, 228, 0.09) 0%, rgba(126, 14, 228, 0) 70%),
     linear-gradient(180deg, rgba(22, 24, 52, 0.28) 0%, rgba(10, 11, 22, 0) 52%, rgba(8, 8, 16, 0.22) 100%);
 }
+/* macOS 宿主给 body > :not(#root) 设置了 no-drag。全屏背景须退出拖动区域计算。 */
+html[data-platform='darwin'][data-dsh-closure-skin] body > .cl-scene {
+  -webkit-app-region: initial !important;
+}
 html[data-dsh-closure-skin] body:not([data-ds-dark-theme]) .cl-scene {
   background-color: #f2f2f7;
   background-image:
