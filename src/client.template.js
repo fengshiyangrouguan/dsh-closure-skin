@@ -199,6 +199,7 @@ html[data-dsh-closure-skin] body[data-ds-dark-theme] {
   --dsw-alias-hovercard-bg: rgba(16, 18, 40, 0.96);
   --dsw-alias-tooltip-bg: rgba(20, 22, 48, 0.97);
   --dsw-alias-toast-bg: rgba(24, 26, 56, 0.97);
+  --dsw-alias-toast-label: #eef0ff;
   --cl-surface-strong: #0d0f20;
   --cl-icon: #ffffff;
   --cl-icon-glow: rgba(255, 255, 255, 0.75);
@@ -242,6 +243,7 @@ html[data-dsh-closure-skin] body:not([data-ds-dark-theme]) {
   --dsw-alias-hovercard-bg: rgba(255, 255, 255, 0.97);
   --dsw-alias-tooltip-bg: rgba(255, 255, 255, 0.98);
   --dsw-alias-toast-bg: rgba(250, 247, 255, 0.98);
+  --dsw-alias-toast-label: #101020;
   --cl-surface-strong: #f2f2f6;
   /* 浅色图标用淡紫，避免深紫发黑 */
   --cl-icon: #a678f0;
