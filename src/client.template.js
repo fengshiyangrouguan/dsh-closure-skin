@@ -628,8 +628,8 @@ html[data-windows-titlebar][data-dsh-closure-skin] [class*='frame']:has(> [class
   content: '${CAPTION_BRAND}';
   position: absolute;
   top: 0;
-  left: 0;
-  right: 0;
+  left: 50%;
+  width: max-content;
   height: var(--dsh-windows-titlebar-height, 40px);
   display: flex;
   align-items: center;
@@ -640,7 +640,7 @@ html[data-windows-titlebar][data-dsh-closure-skin] [class*='frame']:has(> [class
   font-size: 18px;
   font-weight: 900;
   letter-spacing: 0.2em;
-  transform: scale(1.06, 0.72);
+  transform: translateX(-50%) scale(1.06, 0.72);
   transform-origin: center center;
   text-transform: uppercase;
   white-space: nowrap;
